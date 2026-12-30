@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "damdamstudio",
+  "compatibility_date": "2026-12-30",
+  "observability": { "enabled": false },
+  // Next.js 정적 export 결과(out/)를 Workers Static Assets로 서빙한다.
+  // 루트 도메인 damdamstudio.store 전용 — deals.damdamstudio.store(partners 워커)와는 별개.
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
